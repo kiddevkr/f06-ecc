@@ -46,4 +46,4 @@ python f01_checksum.py
 
 자세한 규칙, 시험 방법, 아직 못 푼 자리는 [영어 설명](README.md)에 있습니다.
 
-만든 사람은 **KidDev**입니다: [kiddev.kr](https://kiddev.kr), [github.com/kiddevkr](https://github.com/kiddevkr), [유튜브 @kiddevkr](https://www.youtube.com/@kiddevkr). 2026년 12월에 풀었고, MIT 라이선스라서 이름만 남기면 어디든 써도 됩니다.
+만든 사람은 **KidDev**입니다: [kiddev.kr](https://kiddev.kr), [github.com/kiddevkr](https://github.com/kiddevkr), [유튜브 @kiddevkr](https://www.youtube.com/@kiddevkr). 2026년 12월에 AI와 함께 풀었고, MIT 라이선스라서 이름만 남기면 어디든 써도 됩니다.

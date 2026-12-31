@@ -137,6 +137,6 @@ Both example blocks on priyom.org match. So do all 790 distinct blocks that I re
 
 The block layout, the interleaving and the example blocks come from the [Priyom.org](https://priyom.org) team. Their protocol page made this possible. No other broadcast data is included here.
 
-Found by **KidDev**, December 2026: [kiddev.kr](https://kiddev.kr), [github.com/kiddevkr](https://github.com/kiddevkr), [YouTube @kiddevkr](https://www.youtube.com/@kiddevkr).
+Found by **KidDev** together with AI, December 2026: [kiddev.kr](https://kiddev.kr), [github.com/kiddevkr](https://github.com/kiddevkr), [YouTube @kiddevkr](https://www.youtube.com/@kiddevkr).
 
 MIT License: use it anywhere, just keep the name.
