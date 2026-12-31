@@ -37,7 +37,7 @@ if fixed and crc_ok(fixed):
 
 ## The rule
 
-| | |
+| Parameter | Value |
 |---|---|
 | Code | RS(15,9) over GF(16), 4 interleaved codewords per block |
 | Field polynomial | x^4 + x + 1 |
@@ -55,11 +55,11 @@ The rule reproduces all 96 ECC bits of the example block on priyom.org. After fi
 | Test | Result |
 |---|---|
 | Distinct nonzero payloads with a valid CRC | 541 |
-| at least one received copy matches in all 96 ECC bits | **539** |
-| ECC taken from a different payload (control) | 0 of 541 |
+| of these, at least one received copy matches in all 96 ECC bits | **539** |
+| Control: ECC taken from a different payload | 0 of 541 |
 | Blocks with a bad CRC | 1042 |
-| the decoder returns a result | 735 |
-| the CRC is then valid | **514** |
+| of these, the decoder returns a result | 735 |
+| of these, the CRC is then valid | **514** |
 | Corrected blocks that can be compared with a clean copy | 310, **all identical** |
 
 <details>
