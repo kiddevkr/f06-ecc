@@ -11,4 +11,5 @@ jobs:
         with:
           python-version: "3.x"
       - run: python f06_ecc.py
+      - run: java F06Ecc.java
       - run: python f01_checksum.py

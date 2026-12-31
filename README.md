@@ -53,6 +53,16 @@ if fixed and crc_ok(fixed):
     ...                                       # block recovered
 ```
 
+### Java
+
+[`F06Ecc.java`](F06Ecc.java) does the same in one file, no dependencies (`java F06Ecc.java` runs its self-test). If your decoder keeps the 288-bit block as 36 bytes, sync included, it is one call before you read the data:
+
+```java
+F06Ecc.repairFrame(frame);   // repairs int[36] in place; false = could not, frame unchanged
+```
+
+It only changes the block when the repaired payload also passes the CRC. The block index is outside the ECC and the CRC, so check it separately with `indexCheck`. Both versions give the same result on 3,000 random damaged blocks and on 3,961 blocks from my recordings.
+
 ## The rule
 
 | Parameter | Value |
