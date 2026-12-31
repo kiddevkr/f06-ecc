@@ -130,7 +130,7 @@ def crc_ok(payload):
     return c ^ 0xFFFF == int.from_bytes(by[16:], "big")
 
 
-# F06 block index: XOR of these 5-bit values for every set index bit. Bits 256, 512 and 1024 are unknown.
+# F06 block index: XOR of these 5-bit values for every set index bit. Bits 512 and 1024 are unknown.
 INDEX_BITS = {1: 0b10011, 2: 0b10101, 4: 0b11001, 8: 0b10110, 16: 0b11110, 32: 0b11000, 64: 0b10001, 128: 0b10010,
               256: 0b10100}
 
