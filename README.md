@@ -1,5 +1,21 @@
 # F06 payload ECC, solved
 
+![A damaged block being repaired by the decoder](docs/repair.svg)
+
+<p align="center">
+  <a href="https://github.com/kiddevkr/f06-ecc/actions/workflows/tests.yml"><img src="https://github.com/kiddevkr/f06-ecc/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
+  <img src="https://img.shields.io/badge/python-3-3776ab?logo=python&logoColor=white" alt="Python 3">
+  <img src="https://img.shields.io/badge/dependencies-none-2ea44f" alt="no dependencies">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-8250df" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <b>KidDev</b> ·
+  <a href="https://kiddev.kr">kiddev.kr</a> ·
+  <a href="https://github.com/kiddevkr">GitHub</a> ·
+  <a href="https://www.youtube.com/@kiddevkr">YouTube</a>
+</p>
+
 > "the ECC algorithm is not known"
 > ([priyom.org, F06 protocol](https://priyom.org/number-stations/digital/f06/protocol), read on 31 December 2026)
 
@@ -8,6 +24,8 @@ It is **Reed-Solomon RS(15,9) over GF(16)**, with the nibbles written as exponen
 F06 is a digital shortwave mode for encrypted messages (FSK, 200 baud, 1000 Hz shift). A third of every block is error correction data. This repository has the rule, a small encoder and decoder, and the tests. It recovers damaged blocks. It does not decrypt messages.
 
 [한국어 설명](README.ko.md)
+
+The animation above is the example block from priyom.org with 3 nibbles damaged in each of its 4 pieces, before and after `repair()`. This is how the pieces are laid out:
 
 ![F06 block layout and one codeword](docs/block.svg)
 
@@ -107,4 +125,6 @@ Both example blocks on priyom.org match. So do all 790 distinct blocks that I re
 
 The block layout, the interleaving and the example blocks come from the [Priyom.org](https://priyom.org) team. Their protocol page made this possible. No other broadcast data is included here.
 
-Found by KidDev, December 2026. MIT License: use it anywhere, just keep the name.
+Found by **KidDev**, December 2026: [kiddev.kr](https://kiddev.kr), [github.com/kiddevkr](https://github.com/kiddevkr), [YouTube @kiddevkr](https://www.youtube.com/@kiddevkr).
+
+MIT License: use it anywhere, just keep the name.
