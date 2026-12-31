@@ -96,13 +96,15 @@ The rule reproduces all 96 ECC bits of the example block on priyom.org. After fi
 
 priyom.org says the basics of this one are understood, so it may not be new. The 5 check bits are the XOR of one fixed value per index bit that is set:
 
-| Index bit | 1 | 2 | 4 | 8 | 16 | 32 | 64 | 128 |
-|---|---|---|---|---|---|---|---|---|
-| Value | 10011 | 10101 | 11001 | 10110 | 11110 | 11000 | 10001 | 10010 |
+| Index bit | 1 | 2 | 4 | 8 | 16 | 32 | 64 | 128 | 256 |
+|---|---|---|---|---|---|---|---|---|---|
+| Value | 10011 | 10101 | 11001 | 10110 | 11110 | 11000 | 10001 | 10010 | 10100 |
 
-It matches 2895 of 2917 CRC-valid blocks, over all index values from 0 to 187. The CRC does not cover the index, so a damaged index can still come with a valid CRC. Of the 22 others, 15 have a payload that also arrived with a valid index 1 or 2 bits away, and 7 have nothing to compare with. Two more blocks showed an index above 255 and were left out.
+The value for 256 comes from the table of known index checks that linkfanel (Priyom.org) shared on 31 December 2026. The formula matches all 479 entries of that table, index 0 to 478.
 
-**Still open:** the values for index bits 256, 512 and 1024. I have no reliable blocks above 255.
+In my own recordings it matches 2895 of 2917 CRC-valid blocks, over all index values from 0 to 187. The CRC does not cover the index, so a damaged index can still come with a valid CRC. Of the 22 others, 15 have a payload that also arrived with a valid index 1 or 2 bits away, and 7 have nothing to compare with. Two more blocks showed an index above 255 and were left out.
+
+**Still open:** the values for index bits 512 and 1024. One clean block with that bit set is enough to get each of them.
 
 ### F01 checksums
 
